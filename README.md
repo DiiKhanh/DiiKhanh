@@ -39,9 +39,9 @@
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DiiKhanh&show_icons=true&hide=contribs&hide_border=true&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DiiKhanh&show_icons=true&hide=contribs&hide_border=true" />
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=DiiKhanh&show_icons=true&hide=contribs&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiiKhanh/DiiKhanh/output/github-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiiKhanh/DiiKhanh/output/github-stats.svg" />
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/DiiKhanh/DiiKhanh/output/github-stats.svg" />
 </picture>
 <br /><br />
 
